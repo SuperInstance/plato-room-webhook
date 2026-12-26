@@ -1,5 +1,18 @@
 """Room webhook — HTTP webhook notifications for room events.
 Part of the PLATO framework."""
-from .webhook import RoomWebhook, WebhookEvent, WebhookDelivery
+from .webhook import (
+    DeliveryStatus,
+    RoomWebhook,
+    WebhookDelivery,
+    WebhookEndpoint,
+    WebhookEvent,
+)
+
 __version__ = "0.1.0"
-__all__ = ["RoomWebhook", "WebhookEvent", "WebhookDelivery"]
+__all__ = [
+    "DeliveryStatus",
+    "RoomWebhook",
+    "WebhookDelivery",
+    "WebhookEndpoint",
+    "WebhookEvent",
+]
